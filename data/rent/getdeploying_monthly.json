@@ -4,12 +4,6 @@
  "rows": [
   {
    "chip": "a100",
-   "month": "2025-11",
-   "usd_per_gpu_hour": 1.49,
-   "weeks": 1
-  },
-  {
-   "chip": "a100",
    "month": "2025-12",
    "usd_per_gpu_hour": 1.49,
    "weeks": 5
@@ -77,14 +71,8 @@
   {
    "chip": "a100",
    "month": "2026-11",
-   "usd_per_gpu_hour": 2.06,
-   "weeks": 4
-  },
-  {
-   "chip": "b200",
-   "month": "2025-11",
-   "usd_per_gpu_hour": 5.02,
-   "weeks": 1
+   "usd_per_gpu_hour": 2.05,
+   "weeks": 5
   },
   {
    "chip": "b200",
@@ -155,14 +143,8 @@
   {
    "chip": "b200",
    "month": "2026-11",
-   "usd_per_gpu_hour": 8.1,
-   "weeks": 4
-  },
-  {
-   "chip": "h100",
-   "month": "2025-11",
-   "usd_per_gpu_hour": 2.89,
-   "weeks": 1
+   "usd_per_gpu_hour": 8.12,
+   "weeks": 5
   },
   {
    "chip": "h100",
@@ -233,14 +215,8 @@
   {
    "chip": "h100",
    "month": "2026-11",
-   "usd_per_gpu_hour": 4.07,
-   "weeks": 4
-  },
-  {
-   "chip": "h200",
-   "month": "2025-11",
-   "usd_per_gpu_hour": 3.49,
-   "weeks": 1
+   "usd_per_gpu_hour": 4.09,
+   "weeks": 5
   },
   {
    "chip": "h200",
@@ -311,8 +287,8 @@
   {
    "chip": "h200",
    "month": "2026-11",
-   "usd_per_gpu_hour": 4.88,
-   "weeks": 4
+   "usd_per_gpu_hour": 4.89,
+   "weeks": 5
   }
  ]
 }

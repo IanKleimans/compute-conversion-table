@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "prices_date": "2026-12-02",
  "model": {
   "code": "M",
@@ -7,14 +7,6 @@
   "price_source": "openrouter 2026-11-25"
  },
  "breakeven": [
-  {
-   "month": "2025-11",
-   "chip": "B200",
-   "pct": 46,
-   "rent": 5.02,
-   "revenue": 10.98,
-   "held": false
-  },
   {
    "month": "2025-12",
    "chip": "B200",
@@ -91,17 +83,9 @@
    "month": "2026-11",
    "chip": "B200",
    "pct": 40,
-   "rent": 8.1,
+   "rent": 8.12,
    "revenue": 20.25,
    "held": true
-  },
-  {
-   "month": "2025-11",
-   "chip": "H100",
-   "pct": 111,
-   "rent": 2.89,
-   "revenue": 2.61,
-   "held": false
   },
   {
    "month": "2025-12",
@@ -187,17 +171,9 @@
    "month": "2026-11",
    "chip": "H100",
    "pct": 98,
-   "rent": 4.07,
+   "rent": 4.09,
    "revenue": 4.16,
    "held": true
-  },
-  {
-   "month": "2025-11",
-   "chip": "H200",
-   "pct": 127,
-   "rent": 3.49,
-   "revenue": 2.75,
-   "held": false
   },
   {
    "month": "2025-12",
@@ -283,7 +259,7 @@
    "month": "2026-11",
    "chip": "H200",
    "pct": 114,
-   "rent": 4.88,
+   "rent": 4.89,
    "revenue": 4.28,
    "held": true
   }
@@ -394,9 +370,9 @@
    "measured_month": "2026-05",
    "out_tps": 1572.2,
    "revenue": 4.16,
-   "rent": 4.07,
+   "rent": 4.09,
    "pct": 98,
-   "spread": 0.09
+   "spread": 0.07
   },
   {
    "chip": "H200",
@@ -405,9 +381,9 @@
    "measured_month": "2026-05",
    "out_tps": 1616.8,
    "revenue": 4.28,
-   "rent": 4.88,
+   "rent": 4.89,
    "pct": 114,
-   "spread": -0.6
+   "spread": -0.61
   },
   {
    "chip": "B200",
@@ -416,9 +392,9 @@
    "measured_month": "2026-05",
    "out_tps": 7651.5,
    "revenue": 20.25,
-   "rent": 8.1,
+   "rent": 8.12,
    "pct": 40,
-   "spread": 12.15
+   "spread": 12.13
   }
  ],
  "prices": [

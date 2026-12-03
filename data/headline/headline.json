@@ -27,10 +27,7 @@
    "held": true,
    "interactive_out_tps": 1587.1,
    "revenue_usd_per_gpu_hour": 7.09,
-   "price_source": "openrouter 2026-11-25",
-   "rent_usd_per_gpu_hour": 5.02,
-   "breakeven_utilization_pct": 71,
-   "spread_usd_per_gpu_hour": 2.07
+   "price_source": "openrouter 2026-11-25"
   },
   {
    "model": "D",
@@ -121,10 +118,7 @@
    "held": true,
    "interactive_out_tps": 510.0,
    "revenue_usd_per_gpu_hour": 2.28,
-   "price_source": "openrouter 2026-11-25",
-   "rent_usd_per_gpu_hour": 2.89,
-   "breakeven_utilization_pct": 127,
-   "spread_usd_per_gpu_hour": -0.61
+   "price_source": "openrouter 2026-11-25"
   },
   {
    "model": "D",
@@ -213,10 +207,7 @@
    "held": true,
    "interactive_out_tps": 598.2,
    "revenue_usd_per_gpu_hour": 2.67,
-   "price_source": "openrouter 2026-11-25",
-   "rent_usd_per_gpu_hour": 3.49,
-   "breakeven_utilization_pct": 131,
-   "spread_usd_per_gpu_hour": -0.82
+   "price_source": "openrouter 2026-11-25"
   },
   {
    "model": "D",
@@ -306,10 +297,7 @@
    "interactive_out_tps": 4150.2,
    "exchange_rate": 4.21,
    "revenue_usd_per_gpu_hour": 10.98,
-   "price_source": "openrouter 2026-11-25",
-   "rent_usd_per_gpu_hour": 5.02,
-   "breakeven_utilization_pct": 46,
-   "spread_usd_per_gpu_hour": 5.96
+   "price_source": "openrouter 2026-11-25"
   },
   {
    "model": "M",
@@ -431,9 +419,9 @@
    "interactive_out_tps": 7651.5,
    "revenue_usd_per_gpu_hour": 20.25,
    "price_source": "openrouter 2026-11-25",
-   "rent_usd_per_gpu_hour": 8.1,
+   "rent_usd_per_gpu_hour": 8.12,
    "breakeven_utilization_pct": 40,
-   "spread_usd_per_gpu_hour": 12.15
+   "spread_usd_per_gpu_hour": 12.13
   },
   {
    "model": "M",
@@ -466,10 +454,7 @@
    "exchange_rate": 1.0,
    "software_gain_index": 114.0,
    "revenue_usd_per_gpu_hour": 2.61,
-   "price_source": "openrouter 2026-11-25",
-   "rent_usd_per_gpu_hour": 2.89,
-   "breakeven_utilization_pct": 111,
-   "spread_usd_per_gpu_hour": -0.28
+   "price_source": "openrouter 2026-11-25"
   },
   {
    "model": "M",
@@ -609,9 +594,9 @@
    "interactive_out_tps": 1572.2,
    "revenue_usd_per_gpu_hour": 4.16,
    "price_source": "openrouter 2026-11-25",
-   "rent_usd_per_gpu_hour": 4.07,
+   "rent_usd_per_gpu_hour": 4.09,
    "breakeven_utilization_pct": 98,
-   "spread_usd_per_gpu_hour": 0.09
+   "spread_usd_per_gpu_hour": 0.07
   },
   {
    "model": "M",
@@ -641,10 +626,7 @@
    "interactive_out_tps": 1037.5,
    "exchange_rate": 1.05,
    "revenue_usd_per_gpu_hour": 2.75,
-   "price_source": "openrouter 2026-11-25",
-   "rent_usd_per_gpu_hour": 3.49,
-   "breakeven_utilization_pct": 127,
-   "spread_usd_per_gpu_hour": -0.74
+   "price_source": "openrouter 2026-11-25"
   },
   {
    "model": "M",
@@ -779,9 +761,9 @@
    "interactive_out_tps": 1616.8,
    "revenue_usd_per_gpu_hour": 4.28,
    "price_source": "openrouter 2026-11-25",
-   "rent_usd_per_gpu_hour": 4.88,
+   "rent_usd_per_gpu_hour": 4.89,
    "breakeven_utilization_pct": 114,
-   "spread_usd_per_gpu_hour": -0.6
+   "spread_usd_per_gpu_hour": -0.61
   }
  ],
  "composite": [
