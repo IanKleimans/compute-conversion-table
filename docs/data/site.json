@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20",
- "prices_date": "2026-12-20",
+ "updated": "2026-12-21",
+ "prices_date": "2026-12-21",
  "model": {
   "code": "M",
   "name": "gpt-oss-120b",
@@ -409,7 +409,7 @@
    "model": "gpt-oss-120b",
    "providers": 19,
    "min": 0.15,
-   "median": 0.6,
+   "median": 0.5,
    "max": 0.95
   },
   {
